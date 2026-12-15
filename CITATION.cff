@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you reference this pilot study or repository, please cite it as below."
+title: "Meta Universal Brain Model for Simple BCI"
+authors:
+  - family-names: Rakhmatulin
+    given-names: Ildar
+    email: ildar@pieeg.com
+    affiliation: PiEEG
+  - family-names: El Abbassi
+    given-names: Youssef
+    affiliation: PiEEG
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/pieeg-club/meta-universal-brain-simple-bci"
+url: "https://github.com/pieeg-club/meta-universal-brain-simple-bci"
+keywords:
+  - EEG
+  - BCI
+  - PiEEG
+  - Universal Brain Model
+  - brain foundation model
+preferred-citation:
+  type: unpublished
+  title: "Does a brain foundation model work on a low-cost 8-channel dry EEG headset? A pilot study with PiEEG XR and Meta's Universal Brain Model"
+  authors:
+    - family-names: Rakhmatulin
+      given-names: Ildar
+      email: ildar@pieeg.com
+      affiliation: PiEEG
+    - family-names: El Abbassi
+      given-names: Youssef
+      affiliation: PiEEG
+  year: 2026
+  month: 12
+  url: "https://github.com/pieeg-club/meta-universal-brain-simple-bci"
