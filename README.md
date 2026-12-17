@@ -6,7 +6,7 @@ An independent engineering pilot study evaluating Meta's Universal Brain Model (
 
 ## Paper
 
-[**Read the full preprint (PDF)**](./Universal_Brain_Model_PiEEG_XR_Pilot_Study.pdf)
+[**Read the full preprint (PDF)**](https://www.preprints.org/manuscript/202612.1850)
 
 *Does a brain foundation model work on a low-cost 8-channel dry EEG headset? A pilot study with PiEEG XR and Meta's Universal Brain Model*
 
